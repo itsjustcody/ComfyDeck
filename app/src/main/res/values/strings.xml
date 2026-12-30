@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">ComfyDeck</string>
+    <string name="nav_studio">Studio</string>
+    <string name="nav_graph">Graph</string>
+    <string name="nav_history">History</string>
+    <string name="nav_templates">Templates</string>
+    <string name="action_run_workflow">Run Workflow</string>
+    <string name="action_interrupt">Stop</string>
+    <string name="action_connect">Connect</string>
+    <string name="action_disconnect">Disconnect</string>
+    <string name="action_load_workflow">Load Workflow</string>
+    <string name="action_export_device">Export to Device</string>
+    <string name="action_share_image">Share</string>
+    <string name="action_apply_template">Apply to Workflow</string>
+    <string name="action_reuse_settings">Reuse Settings</string>
+    <string name="status_connected">Connected</string>
+    <string name="status_connecting">Connecting</string>
+    <string name="status_reconnecting">Reconnecting</string>
+    <string name="status_disconnected">Offline</string>
+    <string name="status_error">Error</string>
+    <string name="cd_server_settings">Configure ComfyUI backend server</string>
+    <string name="cd_live_preview">Live generation preview frame</string>
+    <string name="cd_workflow_import">Import ComfyUI workflow JSON</string>
+    <string name="cd_refresh_history">Sync history from ComfyUI server</string>
+    <string name="cd_add_template">Create new prompt template</string>
+    <string name="cd_randomize_seed">Randomize seed value</string>
+    <string name="cd_toggle_favorite">Toggle favorite</string>
+    <string name="cd_close_dialog">Close</string>
+    <string name="cd_zoom_in">Zoom in graph</string>
+    <string name="cd_zoom_out">Zoom out graph</string>
+    <string name="cd_reset_view">Reset graph viewport</string>
+    <string name="cd_auto_layout">Auto-arrange workflow grid</string>
+</resources>

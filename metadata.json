@@ -1,0 +1,6 @@
+{
+  "name": "ComfyDeck",
+  "description": "Modern dark blue Android front-end for ComfyUI with real-time WebSocket progress & live latent previews, full blueprint workflow grid and simplified node tile views, prompt templates, image history, and easy device storage export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
